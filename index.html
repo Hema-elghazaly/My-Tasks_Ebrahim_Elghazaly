@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مهاماتى ebrahim elghazaly</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="manifest" href="manifest.json" />
+<link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="glass-container">
+      <header>
+        <h1><i class="fas fa-calendar-week"></i> نظام المهام الأسبوعي</h1>
+        <p class="description">نظم مهامك حسب أيام الأسبوع بطريقة احترافية</p>
+      </header>
+
+      <div class="dashboard">
+        <div class="stat-card">
+          <i class="fas fa-list-check"></i>
+          <div class="number" id="total-tasks">0</div>
+          <div class="label">المهام الكلية</div>
+        </div>
+        <div class="stat-card">
+          <i class="fas fa-check-circle"></i>
+          <div class="number" id="completed-tasks">0</div>
+          <div class="label">المهام المكتملة</div>
+        </div>
+      </div>
+
+      <div class="week-navigation">
+        <button class="nav-btn" id="prev-week">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="week-title" id="current-week">الأسبوع الحالي</div>
+        <button class="nav-btn" id="next-week">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+      </div>
+
+      <div class="input-section">
+        <input type="text" id="task-input" placeholder="أضف مهمة جديدة..." />
+        <select id="day-select">
+          <option value="saturday">السبت</option>
+          <option value="sunday">الأحد</option>
+          <option value="monday">الاثنين</option>
+          <option value="tuesday">الثلاثاء</option>
+          <option value="wednesday">الأربعاء</option>
+          <option value="thursday">الخميس</option>
+          <option value="friday">الجمعة</option>
+        </select>
+        <button id="add-btn"><i class="fas fa-plus"></i> إضافة</button>
+      </div>
+
+      <div class="task-options">
+        <div class="filter-section">
+          <span class="section-title">تصفية:</span>
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="active">نشطة</button>
+          <button class="filter-btn" data-filter="completed">مكتملة</button>
+        </div>
+        <div class="sort-section">
+          <span class="section-title">ترتيب:</span>
+          <button class="sort-btn active" data-sort="newest">الأحدث</button>
+          <button class="sort-btn" data-sort="oldest">الأقدم</button>
+        </div>
+      </div>
+
+      <div class="days-container" id="days-container">
+        <!-- الأيام والمهام ستضاف هنا ديناميكيًا -->
+      </div>
+
+      <footer>
+        <p>
+          تم الإنشاء باستخدام HTML, CSS, JavaScript &
+          <i class="fas fa-heart" style="color: var(--danger-color)"></i>
+        </p>
+      </footer>
+    </div>
+
+    <div class="notification" id="notification">
+      <i class="fas fa-check-circle"></i>
+      <span>تم حفظ المهمة بنجاح!</span>
+    </div>
+
+    <script src="main.js">
+    </script>
+  </body>
+</html>
